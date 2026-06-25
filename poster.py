@@ -51,7 +51,7 @@ def _threads_publish(container_id: str, config: dict) -> dict:
 
 def post_to_threads(text: str, config: dict) -> dict:
     container_id = _threads_create_container(text, config)
-    time.sleep(5)  # Threads API requires a brief wait before publishing
+    time.sleep(30)  # Meta recommends waiting 30s for upload processing before publishing
     return _threads_publish(container_id, config)
 
 
