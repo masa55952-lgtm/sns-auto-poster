@@ -1,0 +1,19 @@
+# APIキー・秘密情報
+config.txt
+
+# 生成データ（ローカル専用）
+data/knowledge_base.json
+posts/*.json
+logs/*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# OS
+.DS_Store
+Thumbs.db
